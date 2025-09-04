@@ -1,0 +1,9 @@
+Lawson Fairchild
+<lawson.fairchild@student.cune.edu>
+
+1. In order to accept in-line comments you use "read" and then a variable to store the data to.
+2. I used read in order to get user input, cd to change the directory to be whatever the user 
+    input, stat in order to get the size of the file in bytes as a string, numfmt to turn that 
+    string of bytes into a formated string of whatever size is most relevant (ie 1024 bytes 
+    becomes 1kb), file to use to convert the files extension to mimetype, and echo to print 
+    things to the console
